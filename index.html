@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<title>Digitalt Bibliotek</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+
+<h1>Digitalt Bibliotek</h1>
+
+<!-- LOGIN -->
+<h2>Logg inn</h2>
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Passord">
+<button onclick="login()">Logg inn</button>
+
+<h2>Registrer</h2>
+<button onclick="register()">Registrer</button>
+
+<hr>
+
+<h2>Legg til bok</h2>
+
+<input type="text" id="title" placeholder="Tittel">
+<input type="text" id="author" placeholder="Forfatter">
+<input type="text" id="category" placeholder="Kategori">
+
+<button onclick="addBook()">Legg til bok</button>
+
+<hr>
+
+<h2>Bøker i biblioteket</h2>
+
+<ul id="bookList"></ul>
+
+<script type="module" src="index.js"></script>
+<body>
+
+<div class="app">
+
+    <h1>📚 Serdars Bibliotek</h1>
+
+    <div class="grid">
+
+        <div class="card">
+            <h2>Logg inn</h2>
+            <input type="email" id="email" placeholder="E-post">
+            <input type="password" id="password" placeholder="Passord">
+            <button onclick="login()">Logg inn</button>
+            <button class="ghost" onclick="register()">Registrer</button>
+        </div>
+
+        <div class="card">
+            <h2>Legg til bok</h2>
+            <input type="text" id="title" placeholder="Tittel">
+            <input type="text" id="author" placeholder="Forfatter">
+            <input type="text" id="category" placeholder="Kategori">
+            <button onclick="addBook()">Legg til bok</button>
+        </div>
+
+        <div class="card full">
+            <h2>Bøker i biblioteket</h2>
+            <ul id="bookList"></ul>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</body>
+</html>
